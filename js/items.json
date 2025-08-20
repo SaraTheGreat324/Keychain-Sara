@@ -1,0 +1,30 @@
+{
+    "items" : [
+
+        {
+            "name": "Purple Keychain",
+            "price": "5"
+        },
+
+        {
+            "name": "Blue Keychain",
+            "price": "6"
+        },
+
+        {
+            "name": "Silver Keychain",
+            "price": "5"
+        },
+
+        {
+            "name": "Cherry Keychain",
+            "price": "8"
+        },
+
+        {
+            "name": "Pink Keychain",
+            "price": "7"
+        }
+    ]
+
+}
